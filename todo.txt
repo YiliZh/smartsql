@@ -1,0 +1,7 @@
+For python:
+    global variable issue
+    how to integrate between db upload, file upload and sql connect
+
+For sql:
+    think about upload on frontend;
+    visualization

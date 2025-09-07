@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+
+# Packaging/build
+build/
+dist/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Type checking / testing
+.mypy_cache/
+.pytype/
+.pytest_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+
+# Streamlit
+.streamlit/cache/
+.streamlit/secrets.toml
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+logs/
+*.log
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Environment files
+.env
+.env.*
+
+# Local data artifacts (not source)
+data/*.csv
+data/*.rds
+data/*.sas7bdat
+data/*.sas7bcat
+data/*.parquet
+data/*.xlsx
+data/*.xls
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/*.json
+data/*.docx
+
+# Temp files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Node (if present)
+node_modules/
+
+# LangChain/local dbs
+langchain.db
+
+config.py
+*.ipynb
